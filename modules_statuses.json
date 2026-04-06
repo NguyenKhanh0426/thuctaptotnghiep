@@ -1,0 +1,5 @@
+{
+    "UserManagement": true,
+    "OrderProcessing": true,
+    "AttendaceManagement": true
+}

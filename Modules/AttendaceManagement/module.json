@@ -1,0 +1,13 @@
+{
+    "name": "AttendaceManagement",
+    "alias": "attendacemanagement",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\AttendaceManagement\\Providers\\AttendaceManagementServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}
